@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Strizzo: Fruit Squeeze Puzzle</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Strizzo is a free, endless fruit puzzle for iPhone. Trap fruit between two twins and squeeze it into juice.">
+<meta name="apple-itunes-app" content="app-id=6852466117"><link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Chango;src:url(chango.woff2)}@font-face{font-family:Fredoka;src:url(fredoka.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#ff7d89;color:#3d0a1c;font:18px/1.5 Fredoka,system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:48px 20px 40px}
+.logo{display:block;width:min(420px,82vw);height:auto;margin:0 0 20px}
+h1{font:400 clamp(30px,6vw,52px)/1.08 Chango,system-ui;margin:0 0 14px;max-width:15em}p{max-width:34em;margin:0 0 24px}
+.go{display:inline-block;background:#3d0a1c;color:#fff;font:400 21px/1 Chango,system-ui;text-decoration:none;padding:20px 28px;border-radius:18px}
+.go:hover{background:#5c1530}.go:focus-visible,footer a:focus-visible{outline:3px solid #3d0a1c;outline-offset:3px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:44px 0}.shots img{width:100%;height:auto;border-radius:22px;display:block}
+footer{border-top:2px solid #3d0a1c;padding-top:18px;font-size:16px;display:flex;flex-wrap:wrap;gap:6px 24px}footer a{color:inherit}
+@media(max-width:640px){main{padding-top:32px}.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px}.shots img{width:68vw;flex:none;scroll-snap-align:center}}
+[lang=it] .en,[lang=en] .it{display:none}
+</style></head><body><main>
+<img class="logo" src="logo.png" alt="Strizzo">
+<h1><span class="en">Squash the fruit in between.</span><span class="it">Spremi chi sta in mezzo.</span></h1>
+<p><span class="en">Put two matching fruits at the ends of a row and everything between them turns to juice. Fill the glass and beat your best score. No levels, no timer. Free for iPhone, with ads.</span><span class="it">Metti due frutti uguali ai capi di una fila e tutto quello che c’è in mezzo diventa succo. Riempi il bicchiere e batti il tuo record. Niente livelli, niente tempo. Gratis per iPhone, con pubblicità.</span></p>
+<a class="go" href="https://apps.apple.com/app/id6852466117"><span class="en">Get it on the App Store</span><span class="it">Scarica dall’App Store</span></a>
+<div class="shots"><img data-n="1" alt=""><img data-n="2" alt=""><img data-n="3" alt=""></div>
+<footer><span>© 2026 Francesco Novelli</span><a href="privacy.html">Privacy</a><a href="mailto:francesconovelli04@icloud.com"><span class="en">Support</span><span class="it">Assistenza</span></a></footer>
+</main><script>
+const l=(navigator.language||'').startsWith('it')?'it':'en';document.documentElement.lang=l;
+document.querySelectorAll('[data-n]').forEach(i=>{i.src=l+i.dataset.n+'.jpg';i.alt=l=='it'?'Schermata del gioco':'Game screenshot'});
+</script></body></html>
